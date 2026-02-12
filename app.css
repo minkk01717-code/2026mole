@@ -1,0 +1,19 @@
+
+
+.grid {
+    width: 456px;
+    height: 456px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.square {
+    width: 150px;
+    height: 150px;
+    border: 1px solid black;
+
+}
+.mole {
+    background-image: url(./olenchic-ai-generated-9313207_1280.jpg);
+    background-size: cover;
+}
